@@ -1,8 +1,8 @@
 cask "multee" do
-  version "0.1.283"
-  sha256 "ea0268fe1d29dac9ea2a77de7f1029e6cfbc1c4b3bd26673185f474589ecb9ae"
+  version "0.1.284"
+  sha256 "492e8f7843634442722581fd9337282cf9f0b7fe9ef572da3ab1a18cc6590a3c"
 
-  url "https://api.github.com/repos/Rudra370/multee-releases/releases/assets/929175918",
+  url "https://api.github.com/repos/Rudra370/multee-releases/releases/assets/932687044",
       header: [
         "Accept: application/octet-stream",
         "Authorization: Bearer #{ENV.fetch("HOMEBREW_GITHUB_API_TOKEN", "")}",
